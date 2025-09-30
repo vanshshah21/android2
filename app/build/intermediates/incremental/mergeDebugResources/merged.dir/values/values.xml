@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="Black">#000000</color>
+    <color name="Blue">#00bfff</color>
+    <color name="Bottom_Bar">#8b8378</color>
+    <color name="ExtraBottomBar">#696969</color>
+    <color name="FrameOfCenter">#ffe4b5</color>
+    <color name="Linen">#faf0e6</color>
+    <color name="Medium_Blue">#0000cd</color>
+    <color name="MoreBottomBar">#8b8989</color>
+    <color name="Red">#aa0000</color>
+    <color name="White">#ffffff</color>
+    <color name="trans">#0000</color>
+    <color name="transparent">#00000000</color>
+    <string name="app_name">SESSAP_NEW</string>
+    <string name="hello">Hello World, SESActivity!</string>
+    <style name="Animations" parent="@android:Animation"/>
+    <style name="Animations.SplashScreen">
+        <item name="android:windowEnterAnimation">@anim/appear</item>
+        <item name="android:windowExitAnimation">@anim/disappear</item> 
+    </style>
+    <style name="Theme.Transparent" parent="android:Theme">
+		<item name="android:windowIsTranslucent">true</item>
+		<item name="android:windowBackground">@android:color/transparent</item>
+		<item name="android:windowContentOverlay">@null</item>
+		<item name="android:windowNoTitle">true</item>
+		<item name="android:windowIsFloating">true</item>
+		<item name="android:backgroundDimEnabled">false</item>
+		<item name="android:windowAnimationStyle">@style/Animations.SplashScreen</item>				
+	</style>
+    <style name="styleName" parent="android:Widget.Spinner">
+        <item name="android:layout_marginLeft">10px</item>
+        <item name="android:layout_marginRight">10px</item>
+        <item name="android:layout_marginTop">2px</item>
+    </style>
+</resources>

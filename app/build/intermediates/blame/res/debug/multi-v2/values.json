@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "D:\\NoBkp\\Aakash From Take Backup\\Aakash Kambad WorkFIles\\JMC SES SourceCode\\SOURCECODE AND SQL\\SESSAP1\\app\\build\\intermediates\\incremental\\mergeDebugResources\\merged.dir\\values\\values.xml",
+            "map": [
+                {
+                    "source": "D:\\NoBkp\\Aakash From Take Backup\\Aakash Kambad WorkFIles\\JMC SES SourceCode\\SOURCECODE AND SQL\\SESSAP1\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "12,11,6,8,9,15,14,7,13,10,16,5,3,2",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,5,4,6,4,4",
+                        "startOffsets": "492,453,218,311,360,616,570,263,532,413,656,170,115,55",
+                        "endColumns": "39,38,44,48,47,39,45,47,37,40,37,49,47,59",
+                        "endOffsets": "527,487,258,355,403,651,611,306,565,448,689,213,158,110"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,95,134,179,228,276,316,362,410,448,488,526,574,622",
+                        "endColumns": "39,38,44,48,47,39,45,47,37,39,37,47,47,59",
+                        "endOffsets": "90,129,174,223,271,311,357,405,443,483,521,569,617,677"
+                    }
+                },
+                {
+                    "source": "D:\\NoBkp\\Aakash From Take Backup\\Aakash Kambad WorkFIles\\JMC SES SourceCode\\SOURCECODE AND SQL\\SESSAP1\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "8,9,13,2",
+                        "startColumns": "4,1,1,4",
+                        "startOffsets": "369,426,623,114",
+                        "endLines": "8,12,21,6",
+                        "endColumns": "59,12,9,12",
+                        "endOffsets": "424,620,1118,359"
+                    },
+                    "to": {
+                        "startLines": "16,17,21,30",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "682,741,940,1440",
+                        "endLines": "16,20,29,34",
+                        "endColumns": "58,12,9,12",
+                        "endOffsets": "736,935,1435,1685"
+                    }
+                }
+            ]
+        }
+    ]
+}

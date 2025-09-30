@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@+id/relativeLayout1"
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent" android:layout_height="fill_parent"
+	android:background="@drawable/bck" android:gravity="top">
+	<LinearLayout android:id="@+id/linearLayout2"
+		android:layout_below="@+id/linearLayout1" android:layout_width="match_parent"
+		android:layout_centerHorizontal="true"
+		android:gravity="center_horizontal" android:background="@drawable/bottom_title2" android:layout_height="45px">
+		<Button android:width="150px" android:textStyle="bold" android:id="@+id/btn_ourward_without_inward_no_save" android:text="Save" android:layout_height="wrap_content" android:textSize="20px" android:layout_width="80px" android:layout_marginRight="10px"></Button>
+		<TextView android:layout_width="wrap_content" android:textSize="20px" android:layout_marginTop="5dp" android:textAppearance="?android:attr/textAppearanceMedium" android:text="Outward without Inward No" android:textColor="@color/Black" android:textStyle="bold" android:id="@+id/txt_inward_label" android:layout_height="wrap_content" android:width="280px" android:gravity="center"></TextView>
+		<Button android:textStyle="bold" android:id="@+id/btn_ourward_without_inward_no_exit" android:text="Exit" android:layout_height="wrap_content" android:textSize="20px" android:layout_width="80px" android:layout_marginLeft="10px"></Button>
+	</LinearLayout>
+	<FrameLayout android:id="@+id/frameLayout1"
+		android:layout_below="@+id/linearLayout2" android:layout_above="@+id/linearLayout7"
+		android:layout_width="match_parent" android:layout_height="wrap_content"
+		android:layout_marginTop="10px">
+		<ScrollView android:id="@+id/scrollView1"
+			android:layout_width="match_parent" android:scrollbars="horizontal|vertical"
+			android:layout_height="match_parent" android:layout_marginBottom="10px">
+			<LinearLayout android:id="@+id/linearLayout3"
+				android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+				<LinearLayout android:id="@+id/linearLayout1"
+					android:layout_width="match_parent" android:gravity="center_horizontal|center"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_height="match_parent">
+					<ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/outward_truck1" android:id="@+id/img_outward_without_inward_no_truck1"></ImageView>
+				</LinearLayout>
+				<LinearLayout android:id="@+id/linearLayout4"
+					android:layout_width="match_parent" android:layout_height="wrap_content"
+					android:layout_marginTop="20px" android:gravity="center_horizontal|center">
+					<TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+						android:layout_marginRight="50px"
+						android:textSize="20px" 
+						android:textStyle="bold"
+						android:textColor="@color/White"
+						android:width="170px" android:text="Outward No" android:id="@+id/txt_ourward_without_inward_no_outward_no"></TextView>
+					<EditText android:layout_height="wrap_content"
+						android:layout_width="200px" android:singleLine="true"
+						android:textSize="20px" 
+						android:textStyle="bold" android:id="@+id/edt_outward_without_inward_outward_no">
+
+					</EditText>
+				</LinearLayout>
+
+				<LinearLayout android:id="@+id/linearLayout4"
+					android:layout_width="match_parent" android:layout_height="wrap_content"
+					android:layout_marginTop="20px" android:gravity="center_horizontal|center">
+					<TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+						android:text="Date" android:layout_marginRight="50px"
+						android:textSize="20px" 
+						android:textStyle="bold"
+						android:textColor="@color/White"
+						android:width="170px" android:id="@+id/txt_ourward_without_inward_no_outward_date"></TextView>
+					<EditText android:layout_height="wrap_content" android:layout_width="200px" android:singleLine="true"
+						android:inputType="textNoSuggestions"
+						android:textSize="20px" 
+						android:textStyle="bold" android:id="@+id/edt_outward_without_inward_o_date">
+
+					</EditText>
+				</LinearLayout>
+
+
+				<LinearLayout android:id="@+id/linearLayout4"
+					android:layout_width="match_parent" android:layout_height="wrap_content"
+					android:layout_marginTop="20px" android:gravity="center_horizontal|center">
+					<TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+						android:text="Time" android:textSize="20px" 
+						android:textStyle="bold"
+						android:textColor="@color/White"
+						android:width="170px" android:id="@+id/txt_ourward_without_inward_no_outward_time"></TextView>
+					<EditText android:layout_height="wrap_content"
+						android:layout_marginLeft="50px" android:width="100px"
+						android:layout_width="200px"
+						android:singleLine="true" android:inputType="textNoSuggestions"
+						android:textSize="20px" 
+						android:textStyle="bold" android:id="@+id/edt_outward_without_inward_o_time">
+
+					</EditText>
+				</LinearLayout>
+
+
+				<LinearLayout android:id="@+id/linearLayout4"
+					android:layout_width="match_parent" android:layout_height="wrap_content"
+					android:layout_marginTop="20px" android:gravity="center_horizontal|center">
+					<TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+						android:text="Vehicle No"
+						android:textSize="20px" 
+						android:textStyle="bold"
+						android:textColor="@color/White"
+						android:width="170px" android:id="@+id/txt_ourward_without_inward_no_outward_vehicle"></TextView>
+					<EditText android:layout_height="wrap_content"
+						android:layout_width="200px" android:layout_marginLeft="50px"
+						android:singleLine="true"
+						android:inputType="textNoSuggestions|textVisiblePassword|textCapCharacters"
+						android:nextFocusDown="@+id/edt_inward_vehicle_no"
+						android:textSize="20px" 
+						android:textStyle="bold" android:id="@+id/edt_outward_without_inward_o_vehicle_no">
+
+					</EditText>
+				</LinearLayout>
+				
+				
+				<LinearLayout android:id="@+id/linearLayout4"
+					android:layout_width="match_parent" android:layout_height="wrap_content"
+					android:gravity="center_horizontal|center" android:orientation="horizontal"
+					android:layout_marginTop="5px">
+
+				</LinearLayout>
+			</LinearLayout>
+		</ScrollView>
+	</FrameLayout>
+</RelativeLayout> 
+ 

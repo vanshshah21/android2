@@ -1,0 +1,494 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/relativeLayout1"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/bck"
+    android:gravity="top" >
+
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_below="@+id/relativeLayout1"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/bottom_title2"
+        android:gravity="center_horizontal" >
+
+        <Button
+            android:id="@+id/btn_inward_save"
+            android:layout_width="100sp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10px"
+            android:text="Save"
+            android:textSize="17sp"
+            android:textStyle="bold" >
+        </Button>
+
+        <TextView
+            android:id="@+id/txt_inward_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:gravity="center"
+            android:text="Inward Entry"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:textColor="@color/Black"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:width="200sp" >
+        </TextView>
+
+        <Button
+            android:id="@+id/btn_inward_exit"
+            android:layout_width="100sp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10px"
+            android:text="Exit"
+            android:textSize="17sp"
+            android:textStyle="bold" >
+        </Button>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/frameLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/linearLayout7"
+        android:layout_below="@+id/linearLayout2" >
+
+        <ScrollView
+            android:id="@+id/scrollView1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scrollbars="horizontal|vertical" >
+
+            <LinearLayout
+                android:id="@+id/linearLayout3"
+                android:layout_width="match_parent"
+                android:layout_height="400px"
+                android:orientation="vertical" >
+
+                <LinearLayout
+                    android:id="@+id/linearLayout1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center_horizontal|center"
+                    android:gravity="center_horizontal|center" >
+
+                    <ImageView
+                        android:id="@+id/img_inward_truck1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/inward_truck1" >
+                    </ImageView>
+
+                    <ImageView
+                        android:id="@+id/img_inward_truck2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/inward_truck2" >
+                    </ImageView>
+
+                    <ImageView
+                        android:id="@+id/img_inward_truck3"
+                        android:layout_width="150sp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10px"
+                        android:visibility="gone"
+                        android:src="@drawable/inward_truck3" >
+                    </ImageView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_inward_inward_no"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="50px"
+                        android:text="Inward No"
+                        android:textColor="@color/White"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="150sp" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_inward_i_no"
+                        android:layout_width="190sp"
+                        android:layout_height="wrap_content"
+                        android:singleLine="true"
+                        android:textSize="20sp"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLayout45"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_inward_date"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="50px"
+                        android:text="Date"
+                        android:textColor="@color/White"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="150sp" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_inward_i_date"
+                        android:layout_width="190sp"
+                        android:layout_height="wrap_content"
+                        android:inputType="textNoSuggestions"
+                        android:singleLine="true"
+                        android:textSize="20sp"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/liasnearLayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_inward_time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Time"
+                        android:textColor="@color/White"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="150sp" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_inward_i_time"
+                        android:layout_width="190sp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:inputType="textNoSuggestions"
+                        android:singleLine="true"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="100px" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLasdayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <Spinner
+                        android:id="@+id/spn_inward_po_type"
+                        android:layout_width="380sp"
+                        android:layout_height="wrap_content" >
+                    </Spinner>
+
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLayoutasd4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_inward_purchase_order"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Document Selection"
+                        android:textColor="@color/White"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="150sp" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_inward_po_no"
+                        android:layout_width="150sp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10px"
+                        android:inputType="textNoSuggestions|textCapCharacters"
+                        android:nextFocusDown="@+id/edt_inward_po_no"
+                        android:singleLine="true"
+                        android:textSize="20sp"
+                        android:textStyle="bold" >
+                    </EditText>
+
+                  <!--  <requestFocus>
+                    </requestFocus>-->
+
+                    <Spinner
+                        android:id="@+id/spn_inward_po_no"
+                        android:layout_width="40sp"
+                        android:layout_height="wrap_content" >
+                    </Spinner>
+
+                    <ImageView
+                        android:id="@+id/img_inward_find_po"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ico_find_po" >
+                    </ImageView>
+                </LinearLayout>
+
+                  <LinearLayout
+                    android:id="@+id/linearLasdayout4987"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                <Button
+                        android:id="@+id/btn_inward_scan_qr"
+                        style="?android:attr/buttonStyleSmall"
+                        android:layout_width="380sp"
+                        android:layout_height="wrap_content"
+                        android:text="Scan QR" />
+
+                    
+
+                </LinearLayout>
+                
+
+
+                 <LinearLayout
+                    android:id="@+id/linearLasdayout4123"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                     android:visibility="gone"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+                    
+                    <Button
+                        android:id="@+id/btn_inward_sel_itm"
+                        style="?android:attr/buttonStyleSmall"
+                        android:layout_width="300sp"
+                        android:layout_height="wrap_content"
+                        android:text="Add Item" />
+                    
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLaygout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_inward_supplier"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Supplier Name"
+                        android:textColor="@color/White"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="150sp" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_inward_supp_name"
+                        android:layout_width="190sp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:maxLength="200"
+                        android:nextFocusDown="@+id/edt_inward_supp_name"
+                        android:textSize="20sp"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLaygout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_inward_consignment"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="No of Docs"
+
+                        android:textColor="@color/White"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="150sp" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_inward_consignment"
+                        android:layout_width="190sp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:maxLength="2"
+                        android:inputType="number"
+                        android:nextFocusDown="@+id/edt_inward_consignment"
+                        android:textSize="20sp"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLatgyout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_inward_mat_desc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Material Description"
+                        android:textColor="@color/White"
+
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="150sp" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_inward_mat_desc"
+                        android:layout_width="190sp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:nextFocusDown="@+id/txt_inward_mat_desc"
+                        android:maxLength="50"
+                        android:textSize="20sp"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLfghayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_inward_invoice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Invoice/Challan No"
+                        android:textColor="@color/White"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="150sp" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_inward_invoice_no"
+                        android:layout_width="190sp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:inputType="textNoSuggestions|textVisiblePassword|textCapCharacters"
+                        android:nextFocusDown="@+id/edt_inward_invoice_no"
+                        android:singleLine="true"
+                        android:maxLength="20"
+                        android:textSize="20sp"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/lineaghjrLayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_inward_vehicle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Vehicle No"
+                        android:textColor="@color/White"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="150sp" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_inward_vehicle_no"
+                        android:layout_width="190sp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:inputType="textNoSuggestions|textVisiblePassword|textCapCharacters"
+                        android:nextFocusDown="@+id/edt_inward_vehicle_no"
+                        android:singleLine="true"
+                        android:maxLength="20"
+                        android:textSize="20sp"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLahjkyout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_inward_driver"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Driver Name"
+                        android:textColor="@color/White"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:width="150sp" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_inward_driver_name"
+                        android:layout_width="190sp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:inputType="textNoSuggestions|textVisiblePassword|textCapCharacters"
+                        android:nextFocusDown="@+id/edt_inward_driver_name"
+                        android:textSize="20sp"
+                        android:maxLength="60"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLhjayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center"
+                    android:orientation="horizontal" >
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+
+</RelativeLayout>

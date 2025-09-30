@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/relativeLayout1"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/bck"
+    android:gravity="center_vertical" >
+
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="45px"
+        android:layout_below="@+id/linefgarLayout1"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/bottom_title2"
+        android:gravity="center_horizontal" >
+
+        <Button
+            android:id="@+id/btn_general_outward_save"
+            android:layout_width="80px"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10px"
+            android:text="Save"
+            android:textSize="20px"
+            android:textStyle="bold"
+            android:width="80px" >
+        </Button>
+
+        <TextView
+            android:id="@+id/txt_GENERAL_OUTWARD_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="General Outward Entry"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:textColor="@color/Black"
+            android:textSize="20px"
+            android:textStyle="bold" >
+        </TextView>
+
+        <Button
+            android:id="@+id/btn_general_outward_exit"
+            android:layout_width="80px"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10px"
+            android:text="Exit"
+            android:textSize="20px"
+            android:textStyle="bold" >
+        </Button>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/frameLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/linearLayout2"
+        android:layout_marginTop="10px" >
+
+        <ScrollView
+            android:id="@+id/scrollView1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="50px"
+            android:scrollbars="horizontal|vertical" >
+
+            <LinearLayout
+                android:id="@+id/linearLayout3"
+                android:layout_width="match_parent"
+                android:layout_height="400px"
+                android:orientation="vertical" >
+
+                <LinearLayout
+                    android:id="@+id/linearLayout1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center_horizontal|center"
+                    android:gravity="center_horizontal|center" >
+
+                    <ImageView
+                        android:id="@+id/img_general_outward_truck1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/outward_truck1" >
+                    </ImageView>
+                    
+                      <ImageView
+                        android:id="@+id/img_general_outward_truck2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/outward_truck2" >
+                    </ImageView>
+                    
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_gen_outward_outward_no"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="50px"
+                        android:text="Outward No"
+                        android:textColor="@color/White"
+                        android:textSize="20px"
+                        android:textStyle="bold"
+                        android:width="170px" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_general_outward_no"
+                        android:layout_width="200px"
+                        android:layout_height="wrap_content"
+                        android:singleLine="true"
+                        android:textSize="20px"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLaydfghout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_gen_outward_date"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="50px"
+                        android:text="Date"
+                        android:textColor="@color/White"
+                        android:textSize="20px"
+                        android:textStyle="bold"
+                        android:width="170px" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_general_outward_date"
+                        android:layout_width="200px"
+                        android:layout_height="wrap_content"
+                        android:inputType="textNoSuggestions"
+                        android:singleLine="true"
+                        android:textSize="20px"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLayasdout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_gen_outward_time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Time"
+                        android:textColor="@color/White"
+                        android:textSize="20px"
+                        android:textStyle="bold"
+                        android:width="170px" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_general_outward_time"
+                        android:layout_width="200px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:inputType="textNoSuggestions"
+                        android:singleLine="true"
+                        android:textSize="20px"
+                        android:textStyle="bold"
+                        android:width="100px" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLayoasdutasd4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_ginward_purchase_order"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Document Selection"
+                        android:textColor="@color/White"
+                        android:textSize="20px"
+                        android:textStyle="bold"
+                        android:width="170px" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_ginward_po_no"
+                        android:layout_width="160px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10px"
+                        android:inputType="textNoSuggestions|textCapCharacters"
+                        android:nextFocusDown="@+id/edt_ginward_po_no"
+                        android:singleLine="true"
+                        android:textSize="20px"
+                        android:textStyle="bold" >
+                    </EditText>
+
+                    <requestFocus>
+                    </requestFocus>
+
+                    <Spinner
+                        android:id="@+id/spn_ginward_po_no"
+                        android:layout_width="42px"
+                        android:layout_height="wrap_content" >
+                    </Spinner>
+
+                    <ImageView
+                        android:id="@+id/img_ginward_find_po"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ico_find_po" >
+                    </ImageView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLasdayout4123"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <Button
+                        android:id="@+id/btn_ginward_scan_qr"
+                        style="?android:attr/buttonStyleSmall"
+                        android:layout_width="420px"
+                        android:layout_height="wrap_content"
+                        android:text="Scan QR" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearddLayagout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_ginward_supplier"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Supplier Name"
+                        android:textColor="@color/White"
+                        android:textSize="20px"
+                        android:textStyle="bold"
+                        android:width="170px" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_ginward_supp_name"
+                        android:layout_width="200px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:maxLength="100"
+                        android:nextFocusDown="@+id/edt_ginward_supp_name"
+                        android:textSize="20px"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+                
+                  <LinearLayout
+                    android:id="@+id/linearLasdatgyout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_ginward_mat_desc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Material Description"
+                        android:textColor="@color/White"
+                        android:textSize="20px"
+                        android:textStyle="bold"
+                        android:width="170px" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_ginward_mat_desc"
+                        android:layout_width="200px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:enabled="true"
+                        android:textSize="20px"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linffearLayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_gen_outward_vehicle_no"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Vehicle No"
+                        android:textColor="@color/White"
+                        android:textSize="20px"
+                        android:textStyle="bold"
+                        android:width="170px" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_general_outward_vehicle_no"
+                        android:layout_width="200px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:inputType="textNoSuggestions"
+                        android:singleLine="true"
+                        android:textSize="20px"
+                        android:textStyle="bold"
+                        android:width="100px" >
+
+                        <requestFocus>
+                        </requestFocus>
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/lineaasdrLahjkyout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_ginward_driver"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Driver Name"
+                        android:textColor="@color/White"
+                        android:textSize="20px"
+                        android:textStyle="bold"
+                        android:width="170px" >
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edt_ginward_driver_name"
+                        android:layout_width="200px"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="50px"
+                        android:inputType="textNoSuggestions|textVisiblePassword|textCapCharacters"
+                        android:nextFocusDown="@+id/edt_general_outward_remark"
+                        android:textSize="20px"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLayggout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center" >
+
+                    <TextView
+                        android:id="@+id/txt_gen_outward_remark"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Remark"
+                        android:textColor="@color/White"
+                        android:textSize="20px"
+                        android:textStyle="bold" >
+                    </TextView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLssayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20px"
+                    android:gravity="center_horizontal|center"
+                    android:orientation="horizontal" >
+
+                    <EditText
+                        android:id="@+id/edt_general_outward_remark"
+                        android:layout_width="410px"
+                        android:layout_height="wrap_content"
+                        android:maxLength="50"
+                        android:nextFocusDown="@+id/edt_inward_vehicle_no"
+                        android:textSize="20px"
+                        android:textStyle="bold" >
+                    </EditText>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="5px"
+        android:background="@drawable/bottom_title3"
+        android:gravity="center_horizontal|center_vertical" >
+    </RelativeLayout>
+
+</RelativeLayout>

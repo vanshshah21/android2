@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/relativeLayout1"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/bck"
+    android:gravity="center_vertical" >
+
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="30sp"
+        android:layout_below="@+id/linearLayout1"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/bottom_title2"
+        android:gravity="center_horizontal" >
+
+        <TextView
+            android:id="@+id/txt_menu_main_lbl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="JMC SES"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:textColor="@color/Black"
+            android:textSize="17sp"
+            android:textStyle="bold" >
+        </TextView>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/frameLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/linearLayout7"
+        android:layout_below="@+id/linearLayout2"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:layout_marginBottom="40px">
+
+        <ScrollView
+            android:id="@+id/scrollView1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:scrollbars="horizontal|vertical" >
+
+            <RelativeLayout
+                android:id="@+id/relativeLayout3"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" >
+
+                <TableLayout
+                    android:id="@+id/tableLayout1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:background="@color/transparent" >
+
+                    <TableRow
+                        android:id="@+id/tableRow1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical|center_horizontal|center" >
+
+                        <Button
+                            android:id="@+id/btn_menu_device_int"
+                            android:layout_width="150sp"
+                            android:layout_height="100sp"
+                            android:background="@color/trans"
+                            android:drawableTop="@drawable/ico_device"
+                            android:text="Device Intialize"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+
+                        <Button
+                            android:id="@+id/btn_menu_inward"
+                            android:layout_width="120sp"
+                            android:layout_height="100sp"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_in2"
+                            android:text="Gate Inward"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+
+                        <Button
+                            android:id="@+id/btn_menu_outward"
+                            android:layout_width="150sp"
+                            android:layout_height="100sp"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_out2"
+                            android:text="Gate Outward"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+
+                        <Button
+                            android:id="@+id/btn_menu_general_outward"
+                            android:layout_width="150sp"
+                            android:layout_height="110sp"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/icon_gen2"
+                            android:text="General Outward"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+                    </TableRow>
+
+                    <TableRow
+                        android:id="@+id/tableRow2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical|center_horizontal|center"
+                        android:gravity="center_vertical|center_horizontal|center" >
+
+                        <Button
+                            android:id="@+id/btn_menu_transfer_data"
+                            android:layout_width="150sp"
+                            android:layout_height="100sp"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_transfer"
+                            android:text="Transfer Data"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+
+                        <Button
+                            android:id="@+id/btn_menu_review_data"
+                            android:layout_width="150sp"
+                            android:layout_height="100sp"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_review"
+                            android:text="Review Data"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+
+                        <Button
+                            android:id="@+id/btn_menu_help"
+                            android:layout_width="150sp"
+                            android:layout_height="100sp"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_dashboard"
+                            android:text="Dashboard"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+                        
+                        
+
+                        <Button
+                            android:id="@+id/btn_menu_exit"
+                            android:layout_width="150sp"
+                            android:layout_height="100sp"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_exit"
+                            android:text="Exit"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+                    </TableRow>
+
+                    <TableRow
+                        android:id="@+id/TableRow01"
+                         android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical|center_horizontal|center"
+                        android:gravity="center_vertical|center_horizontal|center">
+
+                        <Button
+                            android:id="@+id/btn_menu_notification"
+                            android:layout_width="150sp"
+                            android:layout_height="wrap_content"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_silent_transfer"
+                            android:text="Export SES Data to Memory Card"
+                            android:textColor="@color/White"
+                            android:textSize="16sp"
+                            android:textStyle="bold" >
+                        </Button>
+
+                        <Button
+                            android:id="@+id/btn_menu_lang"
+                            android:layout_width="150sp"
+                            android:layout_height="wrap_content"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_lang_hindi"
+                            android:text="Change Language"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+
+                        <Button
+                            android:id="@+id/btn_menu_chk_update"
+                            android:layout_width="150sp"
+                            android:layout_height="wrap_content"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_update"
+                            android:text="Update App"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+
+                        <Button
+                            android:id="@+id/btn_menu_about"
+                            android:layout_width="150sp"
+                            android:layout_height="wrap_content"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_about"
+                            android:text="About"
+                            android:textColor="@color/White"
+                            android:textSize="18sp"
+                            android:textStyle="bold" >
+                        </Button>
+                        
+                    </TableRow>
+                </TableLayout>
+            </RelativeLayout>
+        </ScrollView>
+    </FrameLayout>
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="30sp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bottom_title3"
+        android:gravity="center_horizontal|center_vertical" >
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal|center_vertical"
+            android:text="© Copyright 2012. SourcePro Infotech Pvt. Ltd."
+            android:textColor="@color/White"
+            android:textSize="20sp"
+            android:textStyle="bold" >
+        </TextView>
+    </RelativeLayout>
+
+</RelativeLayout>

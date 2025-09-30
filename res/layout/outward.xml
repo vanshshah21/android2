@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@+id/relativeLayout1"
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent" android:layout_height="fill_parent"
+	android:background="@drawable/bck" android:gravity="top">
+	<LinearLayout android:id="@+id/linearLayout2"
+		android:layout_below="@+id/linearLayout1" android:layout_width="match_parent"
+		android:layout_height="30px" android:layout_centerHorizontal="true"
+		android:gravity="center_horizontal" android:background="@drawable/bottom_title2">
+		<TextView android:layout_width="wrap_content"
+			android:textAppearance="?android:attr/textAppearanceMedium"
+			android:layout_height="wrap_content" android:layout_marginTop="5dp"
+			android:textColor="@color/Black" android:id="@+id/txt_outward_label"
+			android:text="Outward Entry" android:textSize="20px"
+			android:textStyle="bold"></TextView>
+	</LinearLayout>
+	<FrameLayout android:id="@+id/frameLayout1"
+		android:layout_below="@+id/linearLayout2" android:layout_above="@+id/linearLayout7"
+		android:layout_width="match_parent" android:layout_height="wrap_content"
+		android:layout_marginTop="10px">
+		<ScrollView android:id="@+id/scrollView1"
+			android:layout_width="match_parent" android:scrollbars="horizontal|vertical"
+			android:layout_height="match_parent" android:layout_marginBottom="50px">
+			<LinearLayout android:id="@+id/linearLayout3"
+				android:orientation="vertical" android:layout_width="match_parent"
+				android:layout_height="match_parent">
+				<LinearLayout android:id="@+id/linearLayout1"
+					android:layout_width="match_parent" android:gravity="center_horizontal|center"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_height="match_parent" android:layout_marginTop="20px">
+					<TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+						android:text="Select Supplier"
+						android:textColor="@color/White" android:textSize="25px"
+						android:textStyle="bold" android:width="200px" android:id="@+id/txt_outward_supp"></TextView>
+					<EditText android:layout_height="wrap_content"
+						android:singleLine="true" android:inputType="textNoSuggestions|textCapCharacters"
+						android:nextFocusDown="@+id/edt_inward_po_no" android:id="@+id/edt_outward_po_no"
+						android:layout_width="250px">
+					</EditText>
+					<requestFocus></requestFocus>
+					<Spinner android:layout_height="wrap_content"
+						android:layout_width="42px" android:id="@+id/spn_outward_po_no"></Spinner>
+				</LinearLayout>
+				<LinearLayout android:id="@+id/linearLayout4"
+					android:layout_width="match_parent" android:layout_height="wrap_content"
+					android:gravity="center_horizontal|center">
+					<TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+						android:text="Or" android:textColor="@color/White"
+						android:layout_marginLeft="105px" android:textSize="20px"
+						android:textStyle="bold" android:id="@+id/txt_outward_or"></TextView>
+				</LinearLayout>
+
+				<LinearLayout android:id="@+id/linearLayout4"
+					android:layout_width="match_parent" android:layout_height="wrap_content"
+					android:gravity="center_horizontal|center_vertical">
+					
+					
+					<Button
+                            android:id="@+id/btn_outward_disp_all"
+                            android:background="@color/transparent"
+                            android:drawableTop="@drawable/ico_in2"
+                            android:text="Display All Inward Entry"
+                            android:textColor="@color/White" 
+                            android:textSize="20px" 
+							android:textStyle="bold" 
+							android:layout_width="wrap_content" 
+							android:layout_height="wrap_content">
+                        </Button>
+					
+				
+					
+						<Button
+                            android:id="@+id/btn_outward_without_inward_no"
+                            android:background="@color/transparent"
+                            android:textColor="@color/White" 
+                            android:textSize="20px" 
+							android:textStyle="bold" 
+							android:text="Outward Without Inward" 
+							android:drawableTop="@drawable/ico_in_cross"
+							 android:layout_width="wrap_content" 
+							 android:layout_marginLeft="50px" 
+							 android:layout_height="wrap_content">
+                        </Button>
+                        
+                        
+					
+				</LinearLayout>
+
+
+				<LinearLayout android:id="@+id/linearLayout4"
+					android:layout_height="wrap_content" android:layout_marginTop="20px"
+					android:gravity="center_horizontal|center" android:layout_gravity="center_horizontal|center"
+					android:layout_width="400px">
+					<TextView android:id="@+id/textView3"
+						android:layout_height="wrap_content" android:text="Click on Particular Raw to select Inward."
+						android:layout_width="wrap_content" android:textColor="@color/White"
+						android:textSize="20px" android:textStyle="bold"></TextView>
+				</LinearLayout>
+
+
+				<LinearLayout android:id="@+id/linearLayout4"
+					android:layout_width="match_parent" android:layout_height="wrap_content"
+					android:gravity="center_horizontal|center">
+
+
+					<TableLayout android:id="@+id/tbl_inward_data"
+						android:layout_height="wrap_content" android:layout_width="wrap_content">
+					</TableLayout>
+
+				</LinearLayout>
+			</LinearLayout>
+		</ScrollView>
+	</FrameLayout>
+	<RelativeLayout android:layout_width="match_parent"
+		android:layout_marginTop="5px" android:layout_alignParentBottom="true"
+		android:gravity="center_horizontal|center_vertical"
+		android:layout_height="45dp" android:background="@drawable/bottom_title3"
+		android:id="@+id/relative_bottom">
+
+		<Button android:layout_height="wrap_content" android:width="150px"
+			android:layout_width="150px" android:id="@+id/btn_outward_bck"
+			android:text="Exit" android:textSize="20px" android:textStyle="bold"></Button>
+
+	</RelativeLayout>
+</RelativeLayout> 
+ 

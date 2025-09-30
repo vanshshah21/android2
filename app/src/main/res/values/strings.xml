@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello">Hello World, SESActivity!</string>
+    <string name="app_name">SESSAP_NEW</string>
+    
+      <color name="transparent">#00000000</color>
+    <color name="Bottom_Bar">#8b8378</color>
+    <color name="MoreBottomBar">#8b8989</color>
+    <color name="ExtraBottomBar">#696969</color>
+    <color name="FrameOfCenter">#ffe4b5</color>    
+     <color name="White">#ffffff</color>
+    <color name="Blue">#00bfff</color>
+    <color name="Black">#000000</color>
+    <color name="Red">#aa0000</color>
+    <color name="Medium_Blue">#0000cd</color>
+    <color name="Linen">#faf0e6</color>
+    <color name="trans">#0000</color>
+    
+</resources>

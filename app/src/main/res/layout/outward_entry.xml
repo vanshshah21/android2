@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/relativeLayout1"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/bck"
+    android:gravity="top">
+
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="40sp"
+        android:background="@drawable/bottom_title2"
+        android:gravity="center_vertical|center_horizontal|center">
+
+        <Button
+            android:id="@+id/btn_outward_entry_save"
+            android:layout_width="100sp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10px"
+            android:width="100sp"
+            android:text="Save"
+            android:textSize="17sp"
+            android:textStyle="bold"></Button>
+
+        <TextView
+            android:id="@+id/txt_outward_label2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:width="200sp"
+            android:gravity="center"
+            android:text="Outward Entry"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:textColor="@color/Black"
+            android:textSize="17sp"
+            android:textStyle="bold"></TextView>
+
+        <Button
+            android:id="@+id/btn_outward_entry_exit_ak"
+            android:layout_width="100sp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10px"
+            android:width="100sp"
+            android:text="Exit"
+            android:textSize="17sp"
+            android:textStyle="bold"></Button>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/frameLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/linearLayout7"
+        android:layout_below="@+id/linearLayout2">
+
+        <ScrollView
+            android:id="@+id/scrollView1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="horizontal|vertical">
+
+            <LinearLayout
+                android:id="@+id/linearLayout3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/linearLayout1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center_horizontal|center"
+                    android:gravity="center_horizontal|center">
+
+                    <ImageView
+                        android:id="@+id/img_outward_truck1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/outward_truck1"></ImageView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="top"
+                    android:layout_marginTop="5px"
+                    android:gravity="center_horizontal|center">
+
+
+                    <TableLayout
+                        android:id="@+id/tbl_outward_rec2_data"
+                        android:layout_width="300px"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="top"
+                        android:layout_marginRight="20px"
+                        android:stretchColumns="1"></TableLayout>
+
+                    <TableLayout
+                        android:id="@+id/tbl_outward_rec_data"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="top"></TableLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5px"
+                    android:gravity="center_horizontal|center"
+                    android:orientation="horizontal">
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/linearLayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5px"
+                    android:gravity="center_horizontal|center"
+                    android:orientation="horizontal"></LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+</RelativeLayout> 
+ 

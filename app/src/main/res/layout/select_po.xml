@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical" android:layout_width="match_parent"
+	android:layout_height="match_parent" android:background="@drawable/bck">
+	<LinearLayout android:id="@+id/linearLayout1"
+		android:layout_width="match_parent" android:orientation="vertical" android:gravity="center_horizontal"
+		android:layout_marginTop="20px" android:layout_height="500px">
+
+		<TextView android:id="@+id/textView1" android:layout_width="wrap_content"
+			android:layout_height="wrap_content" android:text="Search PO by Name or Code"
+			android:textSize="20px" android:textStyle="bold" android:textColor="@color/White">
+		</TextView>
+
+
+		<AutoCompleteTextView android:layout_height="wrap_content" android:id="@+id/edt_find_po" android:layout_width="450px" android:layout_marginTop="20px">
+			<requestFocus></requestFocus>
+		</AutoCompleteTextView>
+		<Button android:text="Select" android:id="@+id/btn_find_po_select"
+			android:layout_height="wrap_content" android:layout_width="200px" android:layout_marginTop="20px"></Button>
+	</LinearLayout>
+
+</LinearLayout>

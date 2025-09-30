@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/relativeLayout1"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/bck"
+    android:gravity="center_vertical" >
+
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="30sp"
+        android:layout_below="@+id/linearLayout1"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/bottom_title2"
+        android:gravity="center_horizontal" >
+
+        <TextView
+            android:id="@+id/txt_review_hdr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Review Data"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:textColor="@color/Black"
+            android:textSize="20sp"
+            android:textStyle="bold" >
+        </TextView>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayout_eef"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/linearLayout2"
+        android:layout_marginTop="10px"
+        android:gravity="center_vertical|center_horizontal" >
+
+        <TextView
+            android:id="@+id/txt_review_to_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="From Date :"
+            android:textColor="@color/White"
+            android:textSize="20sp"
+            android:textStyle="bold" >
+        </TextView>
+
+        <Button
+            android:id="@+id/btn_review_date_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10px"
+            android:text="   Date 1   "
+            android:textSize="20sp"
+            android:textStyle="bold" >
+        </Button>
+
+        <TextView
+            android:id="@+id/txt_review_from_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20px"
+            android:text="To Date :  "
+            android:textColor="@color/White"
+            android:textSize="20sp"
+            android:textStyle="bold" >
+        </TextView>
+
+        <Button
+            android:id="@+id/btn_review_date_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10px"
+            android:text="   Date 2   "
+            android:textSize="20sp"
+            android:textStyle="bold" >
+        </Button>
+
+        <Button
+            android:id="@+id/btn_review_date_clear"
+            android:layout_width="100sp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="25px"
+            android:textSize="20sp"
+            android:text="Clear"
+            android:textStyle="bold" >
+        </Button>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayout_ee"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/linearLayout_eef"
+        android:layout_marginTop="10px"
+        android:gravity="center_vertical|center_horizontal" >
+
+        <Spinner
+            android:id="@+id/spn_review_data"
+            android:layout_width="200sp"
+            android:layout_height="wrap_content" >
+        </Spinner>
+        
+        <Spinner
+            android:id="@+id/spn_review_filteration"
+            android:layout_width="200sp"
+            android:layout_marginLeft="25px"
+            android:layout_height="wrap_content" >
+        </Spinner>
+
+        <CheckBox
+            android:id="@+id/chkreviewdataall"
+            android:layout_width="140sp"
+            android:layout_height="55sp"
+            android:checked="true"
+            android:text="Select /Unselect All" />
+
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/frameLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/relativeLayout2"
+        android:layout_below="@+id/linearLayout_ee"
+        android:layout_marginTop="10px" >
+
+        <ScrollView
+            android:id="@+id/scrollView1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scrollbars="horizontal|vertical" >
+
+            <LinearLayout
+                android:id="@+id/linearLayout3"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical" >
+
+                <LinearLayout
+                    android:id="@+id/linearLayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal|center" >
+
+                    <TableLayout
+                        android:id="@+id/tbl_review_data"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" >
+                    </TableLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/relativeLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="40sp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bottom_title3"
+        android:gravity="center_horizontal|center_vertical" >
+
+
+
+        <Button
+            android:id="@+id/btn_review_exit"
+            android:layout_width="190sp"
+            android:layout_height="wrap_content"
+
+            android:layout_alignParentTop="true"
+
+            android:text="Back"
+            android:textColor="@color/Black"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_review_upload"
+            android:layout_width="190sp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="100dp"
+
+            android:layout_alignParentTop="true"
+
+            android:text="Update Status"
+            android:textColor="@color/Black"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</RelativeLayout>

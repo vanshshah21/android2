@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bck"
+    android:orientation="vertical" >
+
+     <LinearLayout
+        android:id="@+id/LinearLayout011"
+        android:layout_width="match_parent"
+        android:layout_marginTop="20px"
+        android:layout_gravity="center_vertical|center_horizontal"
+        android:gravity="center_vertical|center_horizontal"
+        android:orientation="vertical"
+        android:layout_height="wrap_content" >
+
+         <TextView
+             android:id="@+id/textView1"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Insert Item Manually"
+             android:textAppearance="?android:attr/textAppearanceLarge" />
+        
+    </LinearLayout>
+    
+     
+         <LinearLayout
+        android:id="@+id/LinearLayout012"
+        android:layout_width="match_parent"
+        android:layout_marginTop="20px"
+        android:orientation="horizontal"               
+        android:layout_height="wrap_content" >
+
+             <EditText
+                 android:id="@+id/edt_inward_add_itm_manually"
+                 android:layout_width="wrap_content"
+                 android:layout_marginLeft="20sp"
+                 android:layout_height="wrap_content"
+                 android:layout_weight="1"
+                 android:ems="10" >
+
+                 <requestFocus />
+             </EditText>
+
+             <Button
+                 android:id="@+id/btn_inward_add_itm_manually"
+                 android:layout_width="70sp"
+                 android:layout_height="wrap_content"
+                 android:layout_marginLeft="20sp"
+                 android:layout_marginRight="20sp"                 
+                 android:text="Add" />
+        
+    </LinearLayout>
+
+      <LinearLayout
+        android:id="@+id/LinearLayout01"
+        android:layout_width="match_parent"
+        android:layout_marginTop="20px"
+        android:orientation="vertical"               
+        android:layout_above="@+id/LinearLayoutbtnitm"
+        android:layout_height="600sp" >
+
+          <ScrollView
+    		android:id="@+id/scroll"
+    		android:layout_width="fill_parent"
+    		android:layout_height="wrap_content"
+    		android:layout_below="@+id/tblTitles">   
+    
+				<TableLayout
+				    android:layout_marginLeft="20sp" 
+				    android:layout_height="wrap_content"
+					android:id="@+id/tbl_inward_add_itm" 
+					android:layout_width="wrap_content">
+				</TableLayout>
+        </ScrollView> 
+    </LinearLayout>
+
+          <LinearLayout
+        android:id="@+id/LinearLayoutbtnitm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/LinearLayout01" 
+        android:layout_gravity="center_vertical|center_horizontal"
+        android:gravity="center_vertical|center_horizontal"
+        android:orientation="vertical" >
+
+       <Button
+            android:id="@+id/btn_select_items__manually_inward"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Items" />
+
+    </LinearLayout>
+    
+    
+</LinearLayout>

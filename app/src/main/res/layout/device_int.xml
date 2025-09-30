@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@+id/relativeLayout1"
+	android:layout_width="fill_parent" android:layout_height="fill_parent"
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:gravity="center_vertical" android:background="@drawable/bck">
+	<LinearLayout android:id="@+id/linearLayout2"
+		android:layout_below="@+id/linearLayout1" android:layout_width="match_parent"
+		android:layout_height="30px" android:layout_centerHorizontal="true"
+		android:gravity="center_horizontal" android:background="@drawable/bottom_title2">
+		<TextView android:layout_width="wrap_content"
+			android:textAppearance="?android:attr/textAppearanceMedium"
+			android:id="@+id/textView1" android:layout_height="wrap_content"
+			android:layout_marginTop="5dp" android:textColor="@color/Black"
+			android:text="JMC SES" android:textSize="20px" android:textStyle="bold"></TextView>
+	</LinearLayout>
+	<FrameLayout android:id="@+id/frameLayout1"
+		android:layout_below="@+id/linearLayout2" android:layout_above="@+id/linearLayout7"
+		android:layout_width="match_parent" android:layout_height="wrap_content"
+		android:layout_marginTop="70px">
+		<ScrollView android:id="@+id/scrollView1"
+			android:layout_width="match_parent" android:layout_height="match_parent"
+			android:scrollbars="horizontal|vertical">
+			<RelativeLayout android:id="@+id/relativeLayout3"
+				android:layout_width="match_parent" android:layout_height="match_parent"
+				android:gravity="center" android:layout_gravity="center_horizontal">
+				<TableLayout android:id="@+id/tableLayout1"
+					android:layout_height="match_parent" android:layout_width="match_parent"
+					android:background="@color/transparent">
+					<TableRow android:id="@+id/tableRow1"
+						android:layout_width="wrap_content" android:layout_height="wrap_content"
+						android:gravity="center">
+						<Button 
+						    android:textColor="@color/White"
+							android:layout_height="120sp"
+							android:layout_width="wrap_content"
+							android:background="@color/trans" 
+							android:id="@+id/btn_dev_menu_Sync_PO"
+							android:drawableTop="@drawable/sync_po"
+							android:layout_marginRight="10sp" 
+							android:text="Sync Pending Documents"
+							android:textSize="18sp"
+							android:textStyle="bold"></Button>
+						
+						<Button 
+						    android:textColor="@color/White"
+							android:layout_height="120sp"
+							android:layout_width="wrap_content"
+							android:layout_marginLeft="10sp"
+							android:background="@color/trans" 
+							android:id="@+id/btn_dev_menu_Sync_POITMLVL"
+							android:drawableTop="@drawable/sync_po" 
+							android:text="Sync PO Details by Date"
+							android:textSize="18sp"
+							android:textStyle="bold"></Button>
+						
+					</TableRow>
+					<TableRow android:id="@+id/tableRow2"
+						android:layout_width="wrap_content" android:layout_height="wrap_content"
+						android:gravity="center">
+					</TableRow>
+				</TableLayout>
+			</RelativeLayout>
+		</ScrollView>
+	</FrameLayout>
+	<RelativeLayout android:id="@+id/relativeLayout2"
+		android:layout_width="match_parent" android:layout_marginTop="5px"
+		android:layout_alignParentBottom="true" android:gravity="center_horizontal"
+		android:layout_height="40dp" android:background="@drawable/bottom_title3">
+		<Button 
+			android:layout_height="wrap_content"
+		 	android:id="@+id/btn_dev_menu_back"
+			android:layout_width="100sp"
+			android:text="Ok"
+			android:textSize="20px"
+			android:textStyle="bold"></Button>
+	</RelativeLayout>
+</RelativeLayout> 
+ 

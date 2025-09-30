@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:orientation="vertical"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent" android:background="@drawable/bck">
+    <LinearLayout android:id="@+id/linearLayout1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20px" android:gravity="center_vertical|center_horizontal">
+        <Button android:layout_height="wrap_content" android:layout_width="wrap_content" android:id="@+id/btn_gcm_activate" android:text="Activate" android:width="150px"></Button>
+        <Button android:layout_height="wrap_content" android:layout_width="wrap_content" android:id="@+id/btn_gcm_deactivate" android:text="Deavtivate" android:width="150px"></Button>
+    </LinearLayout>
+    
+</LinearLayout>

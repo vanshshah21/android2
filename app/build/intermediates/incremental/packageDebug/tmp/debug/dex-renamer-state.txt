@@ -1,0 +1,4 @@
+#Sat May 25 15:19:21 IST 2024
+base.0=D\:\\NoBkp\\Aakash From Take Backup\\Aakash Kambad WorkFIles\\JMC SES SourceCode\\SOURCECODE AND SQL\\SESSAP1\\app\\build\\intermediates\\dex\\debug\\mergeDexDebug\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

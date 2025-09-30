@@ -1,0 +1,200 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.SESSAPNEW"
+4    android:installLocation="auto"
+5    android:versionCode="2"
+6    android:versionName="6.0" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="8"
+9-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml
+10        android:targetSdkVersion="8" />
+10-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml
+11
+12    <!-- <uses-sdk android:minSdkVersion="8" /> -->
+13
+14    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+14-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:10:5-75
+14-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:10:22-72
+15    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+15-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:12:5-76
+15-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:12:22-73
+16    <uses-permission android:name="android.permission.INTERNET" />
+16-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:13:5-67
+16-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:13:22-64
+17    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+17-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:14:5-79
+17-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:14:22-76
+18    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+18-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:15:5-80
+18-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:15:22-77
+19    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+19-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:16:5-81
+19-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:16:22-78
+20    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS" />
+20-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:17:5-78
+20-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:17:22-75
+21    <uses-permission android:name="android.permission.WRITE_INTERNAL_STORAGE" />
+21-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:18:5-81
+21-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:18:22-78
+22    <uses-permission android:name="android.permission.CAMERA" />
+22-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:19:5-65
+22-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:19:22-62
+23    <uses-permission android:name="android.permission.FLASHLIGHT" />
+23-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:20:5-69
+23-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:20:22-66
+24
+25    <uses-feature android:name="android.hardware.camera" />
+25-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:22:5-60
+25-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:22:19-57
+26    <uses-feature android:name="android.hardware.camera.autofocus" />
+26-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:23:5-70
+26-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:23:19-67
+27
+28    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
+28-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:26:5-84
+28-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:26:22-81
+29    <uses-permission android:name="android.permission.RESTART_PACKAGES" />
+29-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:27:5-75
+29-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:27:22-72
+30    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+30-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:28:5-79
+30-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:28:22-76
+31    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+31-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:12:5-76
+31-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:12:22-73
+32    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+32-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:30:5-76
+32-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:30:22-73
+33
+34    <!-- <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" /> -->
+35    <application
+35-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:33:5-101:19
+36        android:debuggable="true"
+37        android:icon="@drawable/jmc"
+37-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:34:9-37
+38        android:label="@string/app_name" >
+38-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:35:9-41
+39        <activity
+39-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:36:9-47:20
+40            android:name="com.SESSAPNEW.SESActivity"
+40-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:37:13-40
+41            android:screenOrientation="landscape"
+41-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:38:13-50
+42            android:theme="@style/Theme.Transparent" >
+42-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:39:13-53
+43            <intent-filter>
+43-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:40:13-46:29
+44                <action android:name="android.intent.action.MAIN" >
+44-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:41:17-42:26
+44-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:41:25-66
+45                </action>
+46
+47                <category android:name="android.intent.category.LAUNCHER" >
+47-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:44:17-45:28
+47-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:44:27-74
+48                </category>
+49            </intent-filter>
+50        </activity>
+51        <activity
+51-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:48:9-52:74
+52            android:name="com.SESSAPNEW.Menu"
+52-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:49:13-33
+53            android:configChanges="orientation|keyboardHidden"
+53-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:50:13-63
+54            android:screenOrientation="landscape"
+54-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:51:13-50
+55            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+55-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:52:13-71
+56        <activity
+56-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:53:9-57:74
+57            android:name="com.SESSAPNEW.Home"
+57-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:54:13-33
+58            android:configChanges="orientation|keyboardHidden"
+58-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:55:13-63
+59            android:screenOrientation="landscape"
+59-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:56:13-50
+60            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+60-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:57:13-71
+61        <activity
+61-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:58:9-61:74
+62            android:name="com.SESSAPNEW.Inward"
+62-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:59:13-35
+63            android:configChanges="orientation|keyboardHidden"
+63-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:60:13-63
+64            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+64-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:61:13-71
+65        <activity
+65-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:62:9-66:74
+66            android:name="com.SESSAPNEW.Devicemenu"
+66-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:63:13-39
+67            android:configChanges="orientation|keyboardHidden"
+67-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:64:13-63
+68            android:screenOrientation="landscape"
+68-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:65:13-50
+69            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+69-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:66:13-71
+70        <activity
+70-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:67:9-70:74
+71            android:name="com.SESSAPNEW.Outward"
+71-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:68:13-36
+72            android:configChanges="orientation|keyboardHidden"
+72-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:69:13-63
+73            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+73-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:70:13-71
+74        <activity
+74-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:71:9-74:74
+75            android:name="com.SESSAPNEW.Outward_entry"
+75-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:72:13-42
+76            android:configChanges="orientation|keyboardHidden"
+76-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:73:13-63
+77            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+77-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:74:13-71
+78        <activity
+78-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:75:9-78:74
+79            android:name="com.SESSAPNEW.Outward_entry_without_inward"
+79-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:76:13-57
+80            android:configChanges="orientation|keyboardHidden"
+80-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:77:13-63
+81            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+81-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:78:13-71
+82        <activity
+82-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:79:9-82:74
+83            android:name="com.SESSAPNEW.General_outward_entry"
+83-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:80:13-50
+84            android:configChanges="orientation|keyboardHidden"
+84-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:81:13-63
+85            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+85-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:82:13-71
+86        <activity
+86-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:83:9-87:74
+87            android:name="com.SESSAPNEW.Review_data"
+87-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:84:13-40
+88            android:configChanges="orientation|keyboardHidden"
+88-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:85:13-63
+89            android:screenOrientation="landscape"
+89-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:86:13-50
+90            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+90-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:87:13-71
+91
+92        <service
+92-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:89:9-93:19
+93            android:name="com.SESSAPNEW.TransferDataService"
+93-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:90:13-48
+94            android:enabled="true"
+94-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:91:13-35
+95            android:process=":transfer_data_process" >
+95-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:92:13-53
+96        </service>
+97        <service
+97-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:94:9-98:19
+98            android:name="com.SESSAPNEW.Download_apk"
+98-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:95:13-41
+99            android:enabled="true"
+99-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:96:13-35
+100            android:process=":SES_Download_Apk" >
+100-->D:\NoBkp\Aakash From Take Backup\Aakash Kambad WorkFIles\JMC SES SourceCode\SOURCECODE AND SQL\SESSAP1\app\src\main\AndroidManifest.xml:97:13-48
+101        </service>
+102    </application>
+103
+104</manifest>

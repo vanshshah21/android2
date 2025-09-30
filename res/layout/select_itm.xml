@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bck"
+    android:orientation="vertical" >
+
+     <LinearLayout
+        android:id="@+id/LinearLayout011"
+        android:layout_width="match_parent"
+        android:layout_marginTop="20px"
+        android:layout_gravity="center_vertical|center_horizontal"
+        android:gravity="center_vertical|center_horizontal"
+        android:orientation="vertical"
+        android:layout_height="wrap_content" >
+
+         <TextView
+             android:id="@+id/textView1"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Select Item"
+             android:textAppearance="?android:attr/textAppearanceLarge" />
+        
+    </LinearLayout>
+    
+
+      <LinearLayout
+        android:id="@+id/LinearLayout01"
+        android:layout_width="match_parent"
+        android:layout_marginTop="20px"
+        android:orientation="vertical"
+        android:layout_marginBottom="100sp"
+        android:layout_above="@+id/LinearLayoutbtnitm"
+        android:layout_height="700sp" >
+
+        <ListView
+            android:id="@+id/lst_view_Items_Inward"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" >
+        </ListView>
+        
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/LinearLayoutbtnitm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/LinearLayout01" 
+        android:layout_gravity="center_vertical|center_horizontal"
+        android:gravity="center_vertical|center_horizontal"
+        android:orientation="vertical" >
+
+       <Button
+            android:id="@+id/btn_select_items_inward"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Items" />
+
+    </LinearLayout>
+    
+</LinearLayout>
